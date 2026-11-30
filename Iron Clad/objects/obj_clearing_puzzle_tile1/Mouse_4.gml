@@ -1,0 +1,1 @@
+scr_clearing_puzzle(1);
