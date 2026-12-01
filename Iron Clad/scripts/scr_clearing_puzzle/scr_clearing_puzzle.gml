@@ -12,17 +12,22 @@ function scr_clearing_puzzle(_tile_num) {
         // Check if all 6 steps are right
         if (_ctrl.input_index >= _ctrl.seq_length) {
             _ctrl.state = "SOLVED";
-            scr_show_dialogue(["The ancient seal breaks... the clearing gate opens."]);
+            global.clearing_puzzle_solved = true;
+            scr_show_dialogue(["* The ancient seal breaks... the clearing gate opens."]);
+
+            with (obj_dialogue_zone) {
+                instance_destroy();
+            }
 
             with (obj_clearing_gate) {
                 opening = true;
             }
         }
     } else {
-        // Wrong tile try again and reset
+        // Wrong tile reset 
         _ctrl.state = "IDLE";
         _ctrl.input_index = 0;
-        scr_show_dialogue(["Wrong sequence! Pull the lever to try again."]);
+        scr_show_dialogue(["* Wrong sequence! Pull the lever to try again."]);
 
         with (obj_clearing_lever) {
             pulled = false;

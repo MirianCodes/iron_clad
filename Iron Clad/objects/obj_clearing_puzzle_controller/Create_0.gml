@@ -10,3 +10,12 @@ active_tile = 0;
 flash_on_time = 25;
 flash_off_time = 15;
 timer = 0;
+
+if (global.clearing_puzzle_solved) {
+    state = "SOLVED";
+    instance_destroy(obj_clearing_gate);
+    with (obj_clearing_lever) {
+        pulled = true;
+        image_xscale = -abs(image_xscale);
+    }
+}
