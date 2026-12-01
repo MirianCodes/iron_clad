@@ -1,6 +1,6 @@
 if (instance_exists(obj_player)) {
-    x = obj_player.x + 80;
-    y = obj_player.y - 175;
+    x = obj_player.x + 100;
+    y = obj_player.y - 10;
     
     if (keyboard_check_pressed(vk_space) && !is_attacking) {
         is_attacking = true;
@@ -9,7 +9,7 @@ if (instance_exists(obj_player)) {
     
     if (is_attacking) {
         attack_timer--;
-        image_angle = -60;
+        image_angle = -20;
         
         if (attack_timer <= 0) {
             is_attacking = false;

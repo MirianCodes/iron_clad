@@ -12,8 +12,8 @@
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
-    "name":"Iron Clad",
-    "path":"Iron Clad.yyp",
+    "name":"group1",
+    "path":"folders/group1.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",

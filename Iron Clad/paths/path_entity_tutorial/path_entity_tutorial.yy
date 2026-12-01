@@ -5,8 +5,8 @@
   "kind":0,
   "name":"path_entity_tutorial",
   "parent":{
-    "name":"Iron Clad",
-    "path":"Iron Clad.yyp",
+    "name":"Paths",
+    "path":"folders/Paths.yy",
   },
   "points":[
     {"speed":100.0,"x":561.0,"y":255.0,},

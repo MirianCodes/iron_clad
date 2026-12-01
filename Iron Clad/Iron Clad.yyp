@@ -10,7 +10,9 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"group1","folderPath":"folders/group1.yy","name":"group1","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Paths","folderPath":"folders/Paths.yy","name":"Paths","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -58,6 +60,8 @@
     {"id":{"name":"obj_village_to_clearing","path":"objects/obj_village_to_clearing/obj_village_to_clearing.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
     {"id":{"name":"obj_wheelcheckpointstone","path":"objects/obj_wheelcheckpointstone/obj_wheelcheckpointstone.yy",},},
+    {"id":{"name":"path_entity_clearing1","path":"paths/path_entity_clearing1/path_entity_clearing1.yy",},},
+    {"id":{"name":"path_entity_clearing2","path":"paths/path_entity_clearing2/path_entity_clearing2.yy",},},
     {"id":{"name":"path_entity_tutorial","path":"paths/path_entity_tutorial/path_entity_tutorial.yy",},},
     {"id":{"name":"path_entity_village1","path":"paths/path_entity_village1/path_entity_village1.yy",},},
     {"id":{"name":"path_entity_village2","path":"paths/path_entity_village2/path_entity_village2.yy",},},

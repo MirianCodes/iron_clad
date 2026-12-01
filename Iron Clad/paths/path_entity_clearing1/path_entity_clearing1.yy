@@ -1,0 +1,22 @@
+{
+  "$GMPath":"",
+  "%Name":"path_entity_clearing1",
+  "closed":true,
+  "kind":0,
+  "name":"path_entity_clearing1",
+  "parent":{
+    "name":"Paths",
+    "path":"folders/Paths.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":992.0,"y":672.0,},
+    {"speed":100.0,"x":1344.0,"y":1056.0,},
+    {"speed":100.0,"x":1856.0,"y":960.0,},
+    {"speed":100.0,"x":1888.0,"y":1344.0,},
+    {"speed":100.0,"x":1344.0,"y":1280.0,},
+    {"speed":100.0,"x":608.0,"y":992.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}
