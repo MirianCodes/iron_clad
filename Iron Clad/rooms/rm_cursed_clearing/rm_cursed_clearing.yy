@@ -43,6 +43,7 @@
     {"name":"inst_63B0A1F7","path":"rooms/rm_cursed_clearing/rm_cursed_clearing.yy",},
     {"name":"inst_4919DD3E","path":"rooms/rm_cursed_clearing/rm_cursed_clearing.yy",},
     {"name":"inst_348AC570","path":"rooms/rm_cursed_clearing/rm_cursed_clearing.yy",},
+    {"name":"inst_4306964C","path":"rooms/rm_cursed_clearing/rm_cursed_clearing.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -126,6 +127,7 @@
         {"$GMRInstance":"v4","%Name":"inst_63B0A1F7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_63B0A1F7","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":-90.85458,"scaleX":1.0,"scaleY":1.0,"x":1683.0,"y":1619.0,},
         {"$GMRInstance":"v4","%Name":"inst_4919DD3E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4919DD3E","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":-90.945465,"scaleX":1.0,"scaleY":1.0,"x":576.0,"y":672.0,},
         {"$GMRInstance":"v4","%Name":"inst_348AC570","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_348AC570","objectId":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":-92.93504,"scaleX":1.0,"scaleY":1.0,"x":1472.0,"y":608.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4306964C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4306964C","objectId":{"name":"obj_castle_stone_1","path":"objects/obj_castle_stone_1/obj_castle_stone_1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.28626007,"scaleY":0.2600121,"x":511.3321,"y":991.37897,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"trees","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"trees","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":34,"SerialiseWidth":60,"TileCompressedData":[
           4,268435571,268435570,268435569,268435568,-7,-2147483648,4,113,114,115,116,-7,-2147483648,4,113,114,

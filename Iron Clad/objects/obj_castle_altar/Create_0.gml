@@ -1,0 +1,1 @@
+interact_range = 400;
