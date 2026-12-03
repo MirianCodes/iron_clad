@@ -70,6 +70,7 @@
     {"id":{"name":"obj_village_to_clearing","path":"objects/obj_village_to_clearing/obj_village_to_clearing.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
     {"id":{"name":"obj_wheelcheckpointstone","path":"objects/obj_wheelcheckpointstone/obj_wheelcheckpointstone.yy",},},
+    {"id":{"name":"path_entity_castle","path":"paths/path_entity_castle/path_entity_castle.yy",},},
     {"id":{"name":"path_entity_clearing1","path":"paths/path_entity_clearing1/path_entity_clearing1.yy",},},
     {"id":{"name":"path_entity_clearing2","path":"paths/path_entity_clearing2/path_entity_clearing2.yy",},},
     {"id":{"name":"path_entity_tutorial","path":"paths/path_entity_tutorial/path_entity_tutorial.yy",},},

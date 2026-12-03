@@ -1,0 +1,20 @@
+{
+  "$GMPath":"",
+  "%Name":"path_entity_castle",
+  "closed":true,
+  "kind":0,
+  "name":"path_entity_castle",
+  "parent":{
+    "name":"Paths",
+    "path":"folders/Paths.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":128.0,"y":640.0,},
+    {"speed":100.0,"x":128.0,"y":768.0,},
+    {"speed":100.0,"x":1280.0,"y":640.0,},
+    {"speed":100.0,"x":352.0,"y":576.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}
