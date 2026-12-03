@@ -11,11 +11,25 @@
   ],
   "isDnd":false,
   "layers":[
-    {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+    {"$GMRTileLayer":"","%Name":"throne","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"throne","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":0,"SerialiseWidth":0,"TileSerialiseData":[],},"tilesetId":null,"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+    {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7841270","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7841270","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.75,"scaleY":1.5,"x":240.0,"y":160.0,},
         {"$GMRInstance":"v4","%Name":"inst_7768ED6A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7768ED6A","objectId":{"name":"obj_sword","path":"objects/obj_sword/obj_sword.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.06158358,"scaleY":0.06374086,"x":314.0,"y":160.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRTileLayer":"","%Name":"Tiles_1","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":22,"TileCompressedData":[
+          -2,-2147483648,17,10,14,11,12,13,14,15,268435470,14,15,14,15,14,14,15,268435470,15,-4,-2147483648,19,
+          805306422,42,46,43,44,45,46,47,268435502,46,47,46,47,46,46,47,268435502,47,22,-3,-2147483648,19,805306390,
+          74,78,75,76,77,78,79,268435534,78,79,78,79,78,78,79,268435534,79,54,-3,-2147483648,19,805306422,106,
+          110,107,108,109,110,111,268435566,110,111,110,111,110,110,111,268435566,111,22,-3,-2147483648,13,805306390,
+          68,67,68,69,68,67,68,69,66,67,68,69,-5,68,1,22,-3,-2147483648,4,805306422,68,68,100,-3,68,1,100,-4,68,
+          1,101,-3,68,3,100,68,54,-3,-2147483648,1,805306390,-3,68,4,69,68,68,67,-10,68,1,22,-3,-2147483648,1,
+          805306422,-6,68,3,99,100,101,-6,68,3,100,68,54,-3,-2147483648,1,805306390,-5,68,5,67,68,67,68,69,-4,
+          68,4,67,68,68,22,-3,-2147483648,1,805306422,-7,68,11,66,67,68,98,68,100,68,67,68,68,54,-3,-2147483648,
+          23,309,1073741878,1073741846,1073741878,1073741846,1073741878,1073741846,1073741846,66,66,67,1073741846,
+          1073741846,1073741878,1073741846,1073741878,1073741846,1073741878,309,309,-2147483648,-2147483648,309,
+          -6,-2147483648,6,805306390,98,98,99,54,374,-3,0,-2,-2147483648,3,276,-2147483648,-2147483648,
+        ],"TileDataFormat":1,},"tilesetId":{"name":"thrown_tile","path":"tilesets/thrown_tile/thrown_tile.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"Throne_room",
   "parent":{
