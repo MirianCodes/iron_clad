@@ -20,7 +20,15 @@ if (keyboard_check(vk_control)) {
             room_goto(Castle);
         }
     }
+
+    // Ctrl + T -> Jump to Throne Room
+    if (keyboard_check_pressed(ord("T"))) {
+        if (room_exists(Throne_room)) {
+            room_goto(Throne_room);
+        }
+    }
 }
+
 if (!variable_instance_exists(id, "prev_player_hp")) {
     prev_player_hp = global.player_hp;
 }
