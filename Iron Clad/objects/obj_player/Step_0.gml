@@ -12,10 +12,14 @@ if (global.speed_boost_timer > 0) {
 var _hmove = (keyboard_check(ord("D")) || keyboard_check(vk_right)) - (keyboard_check(ord("A")) || keyboard_check(vk_left));
 var _vmove = (keyboard_check(ord("S")) || keyboard_check(vk_down)) - (keyboard_check(ord("W")) || keyboard_check(vk_up));
 
+
 if (_hmove != 0 || _vmove != 0) {
     var _dir = point_direction(0, 0, _hmove, _vmove);
     var _xspd = lengthdir_x(current_speed, _dir);
     var _yspd = lengthdir_y(current_speed, _dir);
+	obj_sword.x += _xspd;
+	obj_sword.y += _yspd;
+	
 
     // --- Horizontal movement & Rock Pushing ---
     var _rock_h = instance_place(x + _xspd, y, obj_pushable_rock);
@@ -88,11 +92,7 @@ if (_hmove != 0 || _vmove != 0) {
 }
 
 // --- Sword ---
-if (keyboard_check_pressed(vk_space)) {
-    with (obj_sword) {
-        image_angle += 45;
-    }
-}
+
 
 // --- Hit cooldown / flash ---
 if (player_hit_cooldown > 0) {

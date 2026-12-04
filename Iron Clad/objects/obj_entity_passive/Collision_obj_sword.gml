@@ -1,4 +1,4 @@
-if (other.is_attacking && hit_cooldown == 0 && !is_spared) {
+if (!is_spared && hit_cooldown == 0) {
     hp--;
     hit_cooldown = 30;
     
