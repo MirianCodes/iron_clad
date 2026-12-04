@@ -1,21 +1,24 @@
 
 
 if (distance_to_object(obj_player) < 20) {
-	    if (keyboard_check_pressed(ord("F"))) {
-	if( obj_player.x < x and abs(obj_player.y - y)< abs(obj_player.x - x)){
-				push(4); //right
+	if(keyboard_check_pressed(ord("F"))){
+var dx = ((obj_player.bbox_left + obj_player.bbox_right) / 2) - ((bbox_left + bbox_right) / 2);
+var dy = ((obj_player.bbox_top + obj_player.bbox_bottom) / 2) - ((bbox_top + bbox_bottom) / 2);
+var hw = ((bbox_right - bbox_left) + (obj_player.bbox_right - obj_player.bbox_left)) / 2;
+var hh = ((bbox_bottom - bbox_top) + (obj_player.bbox_bottom - obj_player.bbox_top)) / 2;
+
+if (abs(dx / hw) > abs(dy / hh)) {
+    if (dx < 0) {
+		push(4); // right
 	}
-	else if( obj_player.x >x and abs(obj_player.y - y)< abs(obj_player.x - x)){
-				push(3); //left
-	}
-	else if( obj_player.y < y and abs(obj_player.x - x)< abs(obj_player.y - y)){
-				push(2); //down
-	}
-	else if( obj_player.y > y and abs(obj_player.x - x)< abs(obj_player.y - y)){
-				push(1); //up
-	}
-	else{}
-		}
+    else  {
+		push(3);
+	} // left
+} else {
+    if (dy < 0) push(2); // down
+    else        push(1); // up
+}
+}
 }
 
 function push(dir){
