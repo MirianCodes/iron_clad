@@ -1,4 +1,4 @@
-//cheat codes for testing
+// cheat codes for testing
 if (keyboard_check(vk_control)) {
     // Ctrl + C -> Jump to clearing
     if (keyboard_check_pressed(ord("C"))) {
@@ -20,4 +20,22 @@ if (keyboard_check(vk_control)) {
             room_goto(Castle);
         }
     }
+}
+if (!variable_instance_exists(id, "prev_player_hp")) {
+    prev_player_hp = global.player_hp;
+}
+
+// sound
+if (global.player_hp < prev_player_hp) {
+    if (instance_exists(obj_audio)) {
+        obj_audio.play_sfx("injury", 0.95, 1.05, 0.80);
+    }
+}
+
+prev_player_hp = global.player_hp;
+
+// death
+if (global.player_hp <= 0 && room != DeathScreen) {
+    global.player_hp = 0;
+    room_goto(DeathScreen);
 }

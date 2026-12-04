@@ -5,6 +5,11 @@ if (instance_exists(obj_player)) {
     if (keyboard_check_pressed(vk_space) && !is_attacking) {
         is_attacking = true;
         attack_timer = 12;
+
+        // Play sword swing sound once when the attack starts
+        if (instance_exists(obj_audio)) {
+            obj_audio.play_sfx("sword", 0.93, 1.07, 0.75);
+        }
     }
     
     if (is_attacking) {

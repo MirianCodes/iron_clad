@@ -43,6 +43,11 @@ if (_in_range && drop_cooldown <= 0 && keyboard_check_pressed(ord("E"))) {
         global.held_scale_y = image_yscale;
         is_carried = true;
         drop_cooldown = 12;
+		
+		// sound
+        if (instance_exists(obj_audio)) {
+            obj_audio.play_sfx("pickup", 0.96, 1.04, 0.70);
+        }
 
         var _box = instance_create_layer(0, 0, "Instances", obj_dialogue);
         _box.dialogue_lines = [

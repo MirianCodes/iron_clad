@@ -8,6 +8,7 @@ global.double_damage_timer = 0; // for powerups
 global.speed_boost_timer = 0;
 global.forced_guilt_timer = 0;
 global.village_intro_seen = false;
+prev_player_hp = global.player_hp;
 
 global.next_spawn_x = undefined;
 global.next_spawn_y = undefined;

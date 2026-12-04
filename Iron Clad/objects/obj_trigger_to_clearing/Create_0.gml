@@ -1,5 +1,5 @@
 target_room = rm_cursed_clearing;
-spawn_x = 928;
+spawn_x = 1344;
 spawn_y = 288;
 triggered = false;
 waiting_for_dialogue = false;

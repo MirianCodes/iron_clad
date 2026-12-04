@@ -19,6 +19,11 @@ if (_in_range && keyboard_check_pressed(ord("E"))) {
 
         global.held_symbol = "";
 
+        // sound
+        if (instance_exists(obj_audio)) {
+            obj_audio.play_sfx("pickup", 0.96, 1.04, 0.75);
+        }
+
         // Check if all three stone have been placed
         if (global.deposited_king && global.deposited_knight && global.deposited_kingdom) {
             global.throne_door_unlocked = true;
