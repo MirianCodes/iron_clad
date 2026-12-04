@@ -23,7 +23,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Iron Clad",
   "resources":[
@@ -143,6 +143,8 @@
     {"id":{"name":"spr_wasteland","path":"sprites/spr_wasteland/spr_wasteland.yy",},},
     {"id":{"name":"spr_wheel","path":"sprites/spr_wheel/spr_wheel.yy",},},
     {"id":{"name":"spr_wheelcheckpointstone","path":"sprites/spr_wheelcheckpointstone/spr_wheelcheckpointstone.yy",},},
+    {"id":{"name":"Sprite44","path":"sprites/Sprite44/Sprite44.yy",},},
+    {"id":{"name":"castle","path":"tilesets/castle/castle.yy",},},
     {"id":{"name":"cursed_tile","path":"tilesets/cursed_tile/cursed_tile.yy",},},
     {"id":{"name":"thrown_tile","path":"tilesets/thrown_tile/thrown_tile.yy",},},
     {"id":{"name":"village_tile","path":"tilesets/village_tile/village_tile.yy",},},
