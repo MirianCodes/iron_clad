@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":9.218322,
+  "duration":5.46127,
   "exportDir":"",
   "name":"snd_dialogue",
   "parent":{
