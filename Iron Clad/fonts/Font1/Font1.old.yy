@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"Font1",
   "parent":{
-    "name":"Iron Clad",
-    "path":"Iron Clad.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "pointRounding":0,
   "ranges":[
