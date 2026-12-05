@@ -37,6 +37,8 @@ if (instance_exists(obj_player)) {
     
     if (keyboard_check_pressed(vk_space)) {
 		is_attacking=true;
+		
+	
 		alarm[0] = game_get_speed(gamespeed_fps)/2;
 
         // Play sword swing sound once when the attack starts

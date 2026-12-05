@@ -1,6 +1,26 @@
 // Pause player movement while dialogue is open
 if (instance_exists(obj_dialogue)) exit;
 
+// --- Attack animation ---
+if (instance_exists(obj_sword) && obj_sword.is_attacking) {
+    sprite_index = spr_swordframe;
+    image_speed = 0;
+
+    // alarm[0] counts down from 30, so progress goes 0 -> 1
+    var _total = game_get_speed(gamespeed_fps) / 2;
+    var _progress = 1 - (obj_sword.alarm[0] / _total);
+    image_index = clamp(floor(_progress * image_number), 0, image_number - 1);
+
+    exit;   // no walking while swinging
+}
+
+// Swing finished: go back to the walk sprite
+if (sprite_index == spr_swordframe) {
+    sprite_index = spr_sidewalk;
+    image_index = 0;
+    image_speed = 0;
+}
+
 // --- Speed (with boost) ---
 var current_speed = variable_global_exists("player_speed") ? global.player_speed : 3;
 if (global.speed_boost_timer > 0) {
@@ -12,14 +32,10 @@ if (global.speed_boost_timer > 0) {
 var _hmove = (keyboard_check(ord("D")) || keyboard_check(vk_right)) - (keyboard_check(ord("A")) || keyboard_check(vk_left));
 var _vmove = (keyboard_check(ord("S")) || keyboard_check(vk_down)) - (keyboard_check(ord("W")) || keyboard_check(vk_up));
 
-
 if (_hmove != 0 || _vmove != 0) {
     var _dir = point_direction(0, 0, _hmove, _vmove);
     var _xspd = lengthdir_x(current_speed, _dir);
     var _yspd = lengthdir_y(current_speed, _dir);
-	obj_sword.x += _xspd;
-	obj_sword.y += _yspd;
-	
 
     // --- Horizontal movement & Rock Pushing ---
     var _rock_h = instance_place(x + _xspd, y, obj_pushable_rock);
@@ -75,24 +91,21 @@ if (_hmove != 0 || _vmove != 0) {
     image_speed = current_speed / 3;   // 1 normally, 1.5 with speed boost
 
     if (_hmove != 0) {
-        sprite_index = spr_sidewalk;   // add when I have it
-        image_xscale = abs(image_yscale) * sign(_hmove) * -1;   // remove the * -1 if the sprite faces right
+        sprite_index = spr_sidewalk;
+        image_xscale = abs(image_yscale) * sign(_hmove) * -1;
     }
     else if (_vmove > 0) {
         sprite_index = spr_frontwalk;
         image_xscale = abs(image_yscale);
     }
     else if (_vmove < 0) {
-        sprite_index = spr_backwalk;   // add when I have it
+        sprite_index = spr_backwalk;
         image_xscale = abs(image_yscale);
     }
 } else {
     image_speed = 0;
     image_index = 0;
 }
-
-// --- Sword ---
-
 
 // --- Hit cooldown / flash ---
 if (player_hit_cooldown > 0) {
