@@ -23,7 +23,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"Iron Clad",
   "resources":[
@@ -58,6 +58,7 @@
     {"id":{"name":"obj_gate_lever","path":"objects/obj_gate_lever/obj_gate_lever.yy",},},
     {"id":{"name":"obj_gate","path":"objects/obj_gate/obj_gate.yy",},},
     {"id":{"name":"obj_lever_controller","path":"objects/obj_lever_controller/obj_lever_controller.yy",},},
+    {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_opengatetrigger","path":"objects/obj_opengatetrigger/obj_opengatetrigger.yy",},},
     {"id":{"name":"obj_opening_cutscene","path":"objects/obj_opening_cutscene/obj_opening_cutscene.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
@@ -68,6 +69,7 @@
     {"id":{"name":"obj_statue_village2","path":"objects/obj_statue_village2/obj_statue_village2.yy",},},
     {"id":{"name":"obj_statue_village3","path":"objects/obj_statue_village3/obj_statue_village3.yy",},},
     {"id":{"name":"obj_sword","path":"objects/obj_sword/obj_sword.yy",},},
+    {"id":{"name":"obj_title","path":"objects/obj_title/obj_title.yy",},},
     {"id":{"name":"obj_trigger_to_clearing","path":"objects/obj_trigger_to_clearing/obj_trigger_to_clearing.yy",},},
     {"id":{"name":"obj_tutorial_gate","path":"objects/obj_tutorial_gate/obj_tutorial_gate.yy",},},
     {"id":{"name":"obj_village_to_castle","path":"objects/obj_village_to_castle/obj_village_to_castle.yy",},},
@@ -127,6 +129,7 @@
     {"id":{"name":"spr_guilt_low","path":"sprites/spr_guilt_low/spr_guilt_low.yy",},},
     {"id":{"name":"spr_guilt_med","path":"sprites/spr_guilt_med/spr_guilt_med.yy",},},
     {"id":{"name":"spr_opengatetrigger","path":"sprites/spr_opengatetrigger/spr_opengatetrigger.yy",},},
+    {"id":{"name":"spr_play_button","path":"sprites/spr_play_button/spr_play_button.yy",},},
     {"id":{"name":"spr_pressure_plate","path":"sprites/spr_pressure_plate/spr_pressure_plate.yy",},},
     {"id":{"name":"spr_pushable_rock","path":"sprites/spr_pushable_rock/spr_pushable_rock.yy",},},
     {"id":{"name":"spr_pushbox","path":"sprites/spr_pushbox/spr_pushbox.yy",},},
@@ -153,6 +156,7 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"Menu","path":"rooms/Menu/Menu.yy",},},
     {"roomId":{"name":"rm_opening_cutscene","path":"rooms/rm_opening_cutscene/rm_opening_cutscene.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"winroom","path":"rooms/winroom/winroom.yy",},},
@@ -163,7 +167,6 @@
     {"roomId":{"name":"WinningScreen","path":"rooms/WinningScreen/WinningScreen.yy",},},
     {"roomId":{"name":"DeathScreen","path":"rooms/DeathScreen/DeathScreen.yy",},},
     {"roomId":{"name":"rm_ending_cutscene","path":"rooms/rm_ending_cutscene/rm_ending_cutscene.yy",},},
-    {"roomId":{"name":"Menu","path":"rooms/Menu/Menu.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
