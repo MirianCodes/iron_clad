@@ -23,7 +23,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Iron Clad",
   "resources":[
@@ -102,6 +102,7 @@
     {"id":{"name":"snd_pickup","path":"sounds/snd_pickup/snd_pickup.yy",},},
     {"id":{"name":"snd_sword","path":"sounds/snd_sword/snd_sword.yy",},},
     {"id":{"name":"snd_walking","path":"sounds/snd_walking/snd_walking.yy",},},
+    {"id":{"name":"spr_backwalk","path":"sprites/spr_backwalk/spr_backwalk.yy",},},
     {"id":{"name":"spr_beginning_cutscene1","path":"sprites/spr_beginning_cutscene1/spr_beginning_cutscene1.yy",},},
     {"id":{"name":"spr_beginning_cutscene2","path":"sprites/spr_beginning_cutscene2/spr_beginning_cutscene2.yy",},},
     {"id":{"name":"spr_beginning_cutscene3","path":"sprites/spr_beginning_cutscene3/spr_beginning_cutscene3.yy",},},
@@ -133,6 +134,7 @@
     {"id":{"name":"spr_pressure_plate","path":"sprites/spr_pressure_plate/spr_pressure_plate.yy",},},
     {"id":{"name":"spr_pushable_rock","path":"sprites/spr_pushable_rock/spr_pushable_rock.yy",},},
     {"id":{"name":"spr_pushbox","path":"sprites/spr_pushbox/spr_pushbox.yy",},},
+    {"id":{"name":"spr_sidewalk","path":"sprites/spr_sidewalk/spr_sidewalk.yy",},},
     {"id":{"name":"spr_statue_village","path":"sprites/spr_statue_village/spr_statue_village.yy",},},
     {"id":{"name":"spr_statue_village2","path":"sprites/spr_statue_village2/spr_statue_village2.yy",},},
     {"id":{"name":"spr_statue_village3","path":"sprites/spr_statue_village3/spr_statue_village3.yy",},},

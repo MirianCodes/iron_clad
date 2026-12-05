@@ -75,7 +75,7 @@ if (_hmove != 0 || _vmove != 0) {
     image_speed = current_speed / 3;   // 1 normally, 1.5 with speed boost
 
     if (_hmove != 0) {
-        // sprite_index = spr_sidewalk;   // add when I have it
+        sprite_index = spr_sidewalk;   // add when I have it
         image_xscale = abs(image_yscale) * sign(_hmove) * -1;   // remove the * -1 if the sprite faces right
     }
     else if (_vmove > 0) {
@@ -83,7 +83,7 @@ if (_hmove != 0 || _vmove != 0) {
         image_xscale = abs(image_yscale);
     }
     else if (_vmove < 0) {
-        // sprite_index = spr_backwalk;   // add when I have it
+        sprite_index = spr_backwalk;   // add when I have it
         image_xscale = abs(image_yscale);
     }
 } else {
