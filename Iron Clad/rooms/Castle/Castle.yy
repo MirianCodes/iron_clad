@@ -14,6 +14,7 @@
     {"name":"inst_F7B3139","path":"rooms/Castle/Castle.yy",},
     {"name":"inst_19E24C01","path":"rooms/Castle/Castle.yy",},
     {"name":"inst_3C561E2","path":"rooms/Castle/Castle.yy",},
+    {"name":"inst_77280EB6","path":"rooms/Castle/Castle.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -31,6 +32,7 @@
     {"$GMRInstanceLayer":"","%Name":"Instances_1","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_A4DF597","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_A4DF597","objectId":{"name":"obj_door_to_throne","path":"objects/obj_door_to_throne/obj_door_to_throne.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5765766,"scaleY":1.4897959,"x":544.0,"y":12.0,},
         {"$GMRInstance":"v4","%Name":"inst_F7B3139","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_F7B3139","objectId":{"name":"obj_enter_throne_room_trigger","path":"objects/obj_enter_throne_room_trigger/obj_enter_throne_room_trigger.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":10.0,"scaleY":14.5,"x":388.0,"y":-344.0,},
+        {"$GMRInstance":"v4","%Name":"inst_77280EB6","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_77280EB6","objectId":{"name":"obj_controlprompt","path":"objects/obj_controlprompt/obj_controlprompt.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1280.0,"y":416.0,},
       ],"layers":[],"name":"Instances_1","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":22,"SerialiseWidth":22,"TileCompressedData":[
           8,288,289,290,291,288,289,290,291,-14,-2147483648,1,22,-3,239,4,320,321,322,323,-13,-2147483648,2,22,

@@ -6,6 +6,9 @@ if (keyboard_check(vk_control)) {
             room_goto(rm_cursed_clearing);
         }
     }
+	 if (keyboard_check_pressed(ord("R"))) {
+		game_restart();
+    }
 
     // Ctrl + V -> Jump to Village 
     if (keyboard_check_pressed(ord("V"))) {

@@ -49,6 +49,8 @@
     {"id":{"name":"obj_clearing_puzzle","path":"objects/obj_clearing_puzzle/obj_clearing_puzzle.yy",},},
     {"id":{"name":"obj_clearing_to_village","path":"objects/obj_clearing_to_village/obj_clearing_to_village.yy",},},
     {"id":{"name":"obj_controller","path":"objects/obj_controller/obj_controller.yy",},},
+    {"id":{"name":"obj_controlprompt","path":"objects/obj_controlprompt/obj_controlprompt.yy",},},
+    {"id":{"name":"obj_deathreturn","path":"objects/obj_deathreturn/obj_deathreturn.yy",},},
     {"id":{"name":"obj_dialogue_zone","path":"objects/obj_dialogue_zone/obj_dialogue_zone.yy",},},
     {"id":{"name":"obj_dialogue","path":"objects/obj_dialogue/obj_dialogue.yy",},},
     {"id":{"name":"obj_door_to_throne","path":"objects/obj_door_to_throne/obj_door_to_throne.yy",},},
