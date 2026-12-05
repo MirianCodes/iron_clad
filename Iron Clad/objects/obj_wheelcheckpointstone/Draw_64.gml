@@ -31,7 +31,7 @@ if (wheel_active) {
     }
 
     // Draw wheel and ticker
-    draw_sprite_ext(spr_colorWheel, 0, _cx, _cy, 1, 1, gui_angle, c_white, 1);
+    draw_sprite_ext(spr_colorWheel, 0, _cx, _cy, 1, 1, gui_angle-90, c_white, 1);
     draw_sprite_ext(spr_ticker, 0, _cx + 300, _cy, 0.3, 0.5, 270, c_red, 1);
     draw_set_halign(fa_left);
 
@@ -56,7 +56,7 @@ if (wheel_active) {
     draw_set_halign(fa_left);
 
     if (keyboard_check_pressed(ord("V")) && !is_spinning && !spun) {
-        spin_speed = random_range(5, 100);
+        spin_speed = random_range(50, 100);
         is_spinning = true;
         spun = true;
     }
