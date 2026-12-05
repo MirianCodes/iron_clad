@@ -103,6 +103,7 @@
     {"id":{"name":"snd_pickup","path":"sounds/snd_pickup/snd_pickup.yy",},},
     {"id":{"name":"snd_sword","path":"sounds/snd_sword/snd_sword.yy",},},
     {"id":{"name":"snd_walking","path":"sounds/snd_walking/snd_walking.yy",},},
+    {"id":{"name":"menu_screen","path":"sprites/menu_screen/menu_screen.yy",},},
     {"id":{"name":"spr_backwalk","path":"sprites/spr_backwalk/spr_backwalk.yy",},},
     {"id":{"name":"spr_beginning_cutscene1","path":"sprites/spr_beginning_cutscene1/spr_beginning_cutscene1.yy",},},
     {"id":{"name":"spr_beginning_cutscene2","path":"sprites/spr_beginning_cutscene2/spr_beginning_cutscene2.yy",},},
