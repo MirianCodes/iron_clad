@@ -1,4 +1,4 @@
-if (!instance_exists(obj_dialogue)) {
+if (!instance_exists(obj_dialogue)&&!(image_speed ==2)) {
     if (variable_instance_exists(id, "is_exit_zone") && is_exit_zone) {
         global.speed_boost_timer = 0;
     }

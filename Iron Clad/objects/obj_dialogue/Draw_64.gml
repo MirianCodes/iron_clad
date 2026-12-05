@@ -26,7 +26,7 @@ draw_set_valign(fa_top);
 var _visible_text = string_copy(dialogue_lines[current_line], 1, floor(char_index));
 var _text_max_w = (_x2 - _x1) - 48;
 
-draw_text_ext(_x1 + 24, _y1 + 22, _visible_text, 26, _text_max_w);
+draw_text_ext_transformed(_x1 + 24, _y1 + 22, _visible_text, 26, _text_max_w,1.4,1.4,0);
 
 // E prompt
 if (char_index >= string_length(dialogue_lines[current_line])) {
