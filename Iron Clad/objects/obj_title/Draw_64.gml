@@ -18,11 +18,11 @@ for (var i = 0; i < array_length(_labels); i++) {
 if(panel == "credits"){
     draw_set_alpha(1);
     draw_set_color(c_white);
-    draw_text_ext_transformed(display_get_width()/3-200, 200, "These are credits.", 50, 1400,2,2,0);
+    draw_text_ext_transformed(display_get_width()/3-600, 200, "CREDITS\n\nContributors: Rena Simon, Mirian Ventura-Garcia, Ben Layton\nArt by Mirian and Rena (Some made with ai) \n Sound Effects by gertarut_hecher, OGsoundFX, Black Snow, WakuWakuWakuWaku, _-_-, LaurenPonder", 50, 1400,2,2,0);
 }
 if(panel == "controls"){
     draw_set_alpha(1);
     draw_set_color(c_white);
-    draw_text_ext_transformed(display_get_width()/3-200, 200, "These are controls.", 50, 1400, 2,2,0);
+    draw_text_ext_transformed(display_get_width()/3-200, 200, "WASD or Arrow Keys to move \n E to interact, pickup an item, or spare an enemy \nSPACE to atttack \n F to open checkpoint wheel or push box \n V to spin wheel, K to skip \n ESC to leave this menu", 50, 1400, 2,2,0);
 }
 

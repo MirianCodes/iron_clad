@@ -1,17 +1,59 @@
-# iron_clad
-Team Members: Ben Layton, Mirian Ventura-Garcia, Rena Simon
+# Iron Clad
 
-Welcome to the first Playable Build, battle or spare entities and learn the mechanics with this tutorial level.
+Iron Clad is a 2D dark fantasy game we made in GameMaker (GML). You play as a knight making your way through a cursed clearing, a village, and a ruined castle while dealing with enemies, puzzles, and a guilt mechanic that affects the screen as you play.
 
-CONTROLS:
-- Movement: W, A, S, D / Arrow Keys
-- Sword Attack: Space Bar
-- E to spare the entity
-- F to interact with the wheel runestone, V to spin the wheel, K to skip
-- G to move the push block puzzle (still in development)
+## What's in the Game
 
-GAMEPLAY FEATURES:
-- Combat & Effects : Taking damage triggers a quick red flash and a temporary invincibility window to reduce spawn killing.
-- The Guilt System: Sparing entities reduces your guilt, while high guilt tints your vision, making it harder to play the game (still in development).
-- Wheel Checkpoints: Spin the wheel across your journey for random blessings (like King's Blessing or Flying Feet) or curses (like Blood Curse or Guilt Trips).
+- Cutscenes & Dialogue:** Opening and ending cutscenes with typewriter dialogue and sound effects.
+
+- Health & Guilt: You have a normal HP bar plus a Guilt meter that adds a visual overlay to the screen as it goes up.
+
+- Rooms: Opening cutscene, Cursed Clearing, Village, Castle, Throne Room, Ending cutscene, Death screen, and Win/Credits screen.
+
+- Throne Room Puzzle: Collect runestone symbols and place them on the right spots in the throne room to reach the ending.
+
+## Controls
+
+- Move: W, A, S, D or Arrow Keys
+
+- Interact / Next Dialogue: E or Space
+
+- Spare an Entity: E
+
+- Attack: Space
+
+- Pick up or drop an object: E
+
+- Open checkpoint: F
+
+- Spin Wheel: V
+
+- Skip Wheel: K
+
+## Testing and Developer Cheat Codes
+
+- Ctrl + R: Restart the game
+
+- Ctrl + C: Jump to Cursed Clearing
+
+- Ctrl + V: Jump to Village
+
+- Ctrl + O: Jump to Castle
+
+- Ctrl + T: Jump to Throne Room
+
+## How to Run It
+
+1. Download or clone the repo.
+
+2. Open GameMaker and open the “Iron Clad.yyp” file.
+
+3. Hit F5 (or click the Play button at the top) to run the game.
+
+## Made With
+
+- GameMaker (GML)
+
+- Custom pixel art, cutscene art, and audio
+
 
