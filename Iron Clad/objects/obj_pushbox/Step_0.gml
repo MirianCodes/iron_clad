@@ -54,4 +54,12 @@ function push(dir){
 	underneath = instance_position(x, y, obj_boxgrid); 
 }
 
+if(x=1664 && y=608){
+	open = true;
+}
+if(x=1696 && y=1184){
+	open = true;
+}
+
+
 			

@@ -18,11 +18,11 @@ for (var i = 0; i < array_length(_labels); i++) {
 if(panel == "credits"){
     draw_set_alpha(1);
     draw_set_color(c_white);
-    draw_text_ext_transformed(display_get_width()/3-200, 300, "These are credits.", 50, 1400,2,2,0);
+    draw_text_ext_transformed(display_get_width()/3-200, 200, "These are credits.", 50, 1400,2,2,0);
 }
 if(panel == "controls"){
     draw_set_alpha(1);
     draw_set_color(c_white);
-    draw_text_ext_transformed(display_get_width()/3-200, 300, "These are controls.", 50, 1400, 2,2,0);
+    draw_text_ext_transformed(display_get_width()/3-200, 200, "These are controls.", 50, 1400, 2,2,0);
 }
 

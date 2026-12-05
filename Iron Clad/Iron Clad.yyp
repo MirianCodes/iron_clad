@@ -31,6 +31,7 @@
     {"id":{"name":"ob_wincontrol","path":"objects/ob_wincontrol/ob_wincontrol.yy",},},
     {"id":{"name":"obj_attack","path":"objects/obj_attack/obj_attack.yy",},},
     {"id":{"name":"obj_audio","path":"objects/obj_audio/obj_audio.yy",},},
+    {"id":{"name":"obj_boxbutton","path":"objects/obj_boxbutton/obj_boxbutton.yy",},},
     {"id":{"name":"obj_boxgrid","path":"objects/obj_boxgrid/obj_boxgrid.yy",},},
     {"id":{"name":"obj_castle_altar","path":"objects/obj_castle_altar/obj_castle_altar.yy",},},
     {"id":{"name":"obj_castle_gate","path":"objects/obj_castle_gate/obj_castle_gate.yy",},},

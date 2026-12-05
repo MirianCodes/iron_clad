@@ -1,4 +1,25 @@
+if (instance_exists(obj_dialogue)) exit;
+
 if (instance_exists(obj_player)) {
+	
+	if(is_attacking){
+		if(y<obj_player.y - 100){
+				y = obj_player.y - 100;
+				x = obj_player.x;
+		}
+				if(y>obj_player.y + 100){
+				y = obj_player.y + 100;
+				x = obj_player.x;
+		}
+				if(x<obj_player.x - 100){
+				y = obj_player.y;
+				x = obj_player.x-100;
+		}
+				if(x>obj_player.x + 100){
+				y = obj_player.y;
+				x = obj_player.x+100;
+		}
+	}
 
 	if keyboard_check(ord("W")) or keyboard_check(vk_up){
 		state = "Up";
@@ -15,6 +36,7 @@ if (instance_exists(obj_player)) {
 		else{}
     
     if (keyboard_check_pressed(vk_space)) {
+		is_attacking=true;
 		alarm[0] = game_get_speed(gamespeed_fps)/2;
 
         // Play sword swing sound once when the attack starts

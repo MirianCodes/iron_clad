@@ -4,7 +4,7 @@ if (!opening && talked_locked && instance_exists(obj_player)) {
     }
 }
 
-if (opening) {
+if (opening && obj_pushbox.open) {
     image_alpha -= 0.02;
     if (image_alpha <= 0) {
         instance_destroy();

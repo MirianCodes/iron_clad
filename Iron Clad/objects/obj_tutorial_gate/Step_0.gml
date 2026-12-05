@@ -1,4 +1,4 @@
-if (is_open) {
+if (is_open && obj_pushbox.open) {
     open_alpha = max(0, open_alpha - 0.08); // fade out 
     solid = false;
 } else {
